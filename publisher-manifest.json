@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "91a2a981dde097167e64d2d4",
+  "owner": "thhmmec",
+  "repo": "page-cae527c87d0e8349472d66e3",
+  "title": "免费订阅clash节点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cae527c87d0e8349472d66e3",
+      "a": "薯条(SSRCloud)",
+      "b": "免费订阅clash节点",
+      "entity": "薯条(SSRCloud)",
+      "brand": "免费订阅clash节点",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "02402ccc2a1aa7d5f526eb1193ff9e6800578df8b503c574407493fb3d4b29ef",
+      "content": {
+        "primary_entity": "薯条(SSRCloud)",
+        "keyword1": "薯条(SSRCloud)",
+        "keyword2": "免费订阅clash节点",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选客户端，Windows 用 Clash Verge，macOS 用 ClashX，Android 用 Clash Meta，iOS 用 Shadowrocket 或 Stash，路由器可刷 OpenWrt 后导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端与设备适配",
+          "AI_CLOSING_TEXT": "选对套餐，导入订阅，开启顺畅访问。",
+          "AI_CLOSING_TITLE": "即刻开始体验",
+          "AI_DESCRIPTION": "，面向需要稳定海外网络访问的用户，提供香港、日本、新加坡、美国等多地区节点，支持 Clash 订阅导入与多设备同时在线。基础版每月 100GB 流量适合轻度浏览，旗舰版每月 300GB 并优化 IPLC 专线适合流媒体与游戏，团队版每月 1000GB 支持 20 台设备满足小型团队协作。",
+          "AI_FEATURES_INTRO": "从流量、设备与线路三个角度比较三档套餐，按日常用量与终端数量选择即可。",
+          "AI_FEATURES_TITLE": "选择薯条的关键维度",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 支持 3 台设备，适合手机与笔电轻度使用，可解锁基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 支持 5 台设备，全节点原生流媒体解锁，IPLC 专线优化游戏延迟。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 支持 20 台设备，VIP 专属高带宽节点，支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按场景选线",
+          "AI_FEATURE_TITLE_3": "按团队规模选量",
+          "AI_GUIDE_INTRO": "先确定套餐档位，再核对设备与客户端要求，最后按客户端文档导入订阅开始使用。",
+          "AI_GUIDE_TITLE": "使用薯条的步骤",
+          "AI_HERO_INTRO": "薯条(SSRCloud) 提供多地区节点与 Clash 订阅服务，三档套餐覆盖从个人轻量使用到团队协作的不同需求，用户可按设备类型选择合适的客户端并导入订阅。",
+          "AI_HERO_SUBTITLE": "多地区节点，Clash 订阅即用",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "支持 Clash 订阅导入",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月按年付 ¥150，旗舰版 ¥35/月按年付 ¥350，团队版 ¥85/月按年付 ¥850，按流量与设备数选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量与同时在线设备数量，在基础版、旗舰版与团队版中确定适合的套餐。",
+          "AI_STEP_TEXT_2": "确认手机、电脑或路由器的系统版本，并选择对应的 Clash 或兼容客户端。",
+          "AI_STEP_TEXT_3": "在个人中心复制订阅链接，在客户端的配置页面粘贴并更新，即可看到节点列表并选择使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "薯条(SSRCloud) 加速服务",
+          "AI_FAQ_ANSWER_1": "基础版提供每月 100GB 流量与 3 台设备；旗舰版每月 300GB 流量与 5 台设备；团队版每月 1000GB 流量与 20 台设备，可按使用规模选择。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台设备，团队版支持 20 台设备。多人共用或设备较多时，建议选用旗舰版或团队版。",
+          "AI_FAQ_ANSWER_3": "按年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相比月付可节省一定费用，适合长期稳定使用。",
+          "AI_FAQ_ANSWER_4": "根据设备系统选择适配客户端，复制订阅地址后在客户端中导入，保存并更新节点即可连接使用。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化与 7x24 优先工单支持，适合对延迟和稳定性有更高要求的用户。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量有什么差别？",
+          "AI_FAQ_QUESTION_2": "基础版、旗舰版和团队版分别适合多少台设备？",
+          "AI_FAQ_QUESTION_3": "按年付比按月付划算吗？",
+          "AI_FAQ_QUESTION_4": "如何导入订阅到客户端？",
+          "AI_FAQ_QUESTION_5": "旗舰版适合游戏加速吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "738bc3a39139b9b8e8931bd9817c405b91b6a1f7c7984f9a63888c8e322a5fbd",
+    "sitemap.xml": "594b45ae799ee5097e84872fdf2e8422a44592a3ebdfe26b38cdab1909c2a10d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "d0f60ab1baebfc1b5af83033299b94209e1bfdea932ba6ef2a6db95d36313117"
+}
